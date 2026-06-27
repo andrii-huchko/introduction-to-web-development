@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Andrii Huchko, web developer building accessible, responsive websites with HTML, CSS, and JavaScript." />
+  <meta name="author" content="Andrii Huchko" />
+  <title>Andrii Huchko — Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard / screen-reader users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#home" aria-label="Andrii Huchko home">AH<span aria-hidden="true">.</span></a>
+
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a class="nav__link" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme">
+            <span aria-hidden="true">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__content reveal">
+        <p class="hero__eyebrow">Hi, my name is</p>
+        <h1 class="hero__title">Andrii Huchko</h1>
+        <h2 class="hero__subtitle">I build accessible, responsive websites for the web.</h2>
+        <p class="hero__text">
+          A web developer focused on writing clean HTML, thoughtful CSS, and
+          interactive JavaScript that works for everyone, on every screen size.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">View my work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero__media reveal">
+        <img
+          class="hero__avatar"
+          src="assets/avatar.svg"
+          width="280"
+          height="280"
+          alt="Illustrated avatar of Andrii Huchko, a smiling web developer"
+        />
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <h2 class="section__title">About me</h2>
+      <div class="about">
+        <div class="about__text reveal">
+          <p>
+            I'm a web developer who enjoys turning ideas into fast, accessible
+            websites. I completed Coursera's <strong>Introduction to Web
+            Development</strong> course, where I practiced building real projects
+            with HTML, CSS, and JavaScript.
+          </p>
+          <p>
+            I care about the details that make a site usable for everyone:
+            semantic markup, descriptive alt text, keyboard navigation, and
+            layouts that adapt smoothly from phones to desktops.
+          </p>
+          <ul class="about__facts">
+            <li><span class="about__num" data-count="3">0</span><span>Featured projects</span></li>
+            <li><span class="about__num" data-count="100">0</span><span>% responsive</span></li>
+            <li><span class="about__num" data-count="12">0</span><span>Skills learned</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section--alt" id="projects">
+      <h2 class="section__title">Projects</h2>
+      <p class="section__lead">A few things I've built while learning web development.</p>
+
+      <!-- Filter buttons (JavaScript interactivity) -->
+      <div class="filters" role="group" aria-label="Filter projects by category">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="html">HTML/CSS</button>
+        <button class="filter" data-filter="js">JavaScript</button>
+        <button class="filter" data-filter="responsive">Responsive</button>
+      </div>
+
+      <ul class="projects">
+        <li class="project reveal" data-category="html responsive">
+          <img
+            class="project__img"
+            src="assets/project-landing.svg"
+            width="600"
+            height="360"
+            alt="Screenshot mock-up of a clean product landing page with a hero banner and call-to-action button"
+          />
+          <div class="project__body">
+            <h3 class="project__title">Landing Page</h3>
+            <p class="project__desc">
+              A responsive marketing landing page built with semantic HTML and
+              modern CSS layout (Flexbox &amp; Grid).
+            </p>
+            <ul class="project__tags">
+              <li>HTML</li><li>CSS</li><li>Responsive</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link">Live demo</a>
+              <a href="#" class="link">Source</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project reveal" data-category="js responsive">
+          <img
+            class="project__img"
+            src="assets/project-todo.svg"
+            width="600"
+            height="360"
+            alt="Mock-up of a to-do list application showing checkboxes and a task input field"
+          />
+          <div class="project__body">
+            <h3 class="project__title">To-Do App</h3>
+            <p class="project__desc">
+              An interactive task manager with add, complete, and delete
+              features, powered by vanilla JavaScript and local storage.
+            </p>
+            <ul class="project__tags">
+              <li>JavaScript</li><li>DOM</li><li>UX</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link">Live demo</a>
+              <a href="#" class="link">Source</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project reveal" data-category="js">
+          <img
+            class="project__img"
+            src="assets/project-weather.svg"
+            width="600"
+            height="360"
+            alt="Mock-up of a weather widget displaying a sun icon, temperature, and city name"
+          />
+          <div class="project__body">
+            <h3 class="project__title">Weather Widget</h3>
+            <p class="project__desc">
+              A small widget that fetches and displays live weather data,
+              demonstrating asynchronous JavaScript and API handling.
+            </p>
+            <ul class="project__tags">
+              <li>JavaScript</li><li>Fetch API</li><li>Async</li>
+            </ul>
+            <div class="project__links">
+              <a href="#" class="link">Live demo</a>
+              <a href="#" class="link">Source</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <h2 class="section__title">Skills</h2>
+      <ul class="skills">
+        <li class="skill">
+          <img src="assets/icon-html.svg" width="40" height="40" alt="HTML5 logo" />
+          <span>HTML5</span>
+        </li>
+        <li class="skill">
+          <img src="assets/icon-css.svg" width="40" height="40" alt="CSS3 logo" />
+          <span>CSS3</span>
+        </li>
+        <li class="skill">
+          <img src="assets/icon-js.svg" width="40" height="40" alt="JavaScript logo" />
+          <span>JavaScript</span>
+        </li>
+        <li class="skill">
+          <img src="assets/icon-a11y.svg" width="40" height="40" alt="Accessibility icon" />
+          <span>Accessibility</span>
+        </li>
+        <li class="skill">
+          <img src="assets/icon-responsive.svg" width="40" height="40" alt="Responsive design icon showing a phone and desktop" />
+          <span>Responsive Design</span>
+        </li>
+        <li class="skill">
+          <img src="assets/icon-git.svg" width="40" height="40" alt="Git version control logo" />
+          <span>Git &amp; GitHub</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--alt" id="contact">
+      <h2 class="section__title">Get in touch</h2>
+      <p class="section__lead">
+        Have a question or want to work together? Send me a message.
+      </p>
+
+      <form class="contact" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required />
+          <small class="field__error" id="nameError" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+          <small class="field__error" id="emailError" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <small class="field__error" id="messageError" aria-live="polite"></small>
+        </div>
+
+        <button type="submit" class="btn btn--primary">Send message</button>
+        <p class="contact__status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      &copy; <span id="year"></span> Andrii Huchko. Built with HTML, CSS &amp; JavaScript.
+    </p>
+    <ul class="social" aria-label="Social links">
+      <li><a class="link" href="https://github.com/" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+      <li><a class="link" href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+      <li><a class="link" href="mailto:andrii.huchko@gmail.com">Email</a></li>
+    </ul>
+
+    <button class="to-top" id="toTop" aria-label="Back to top" hidden>↑</button>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

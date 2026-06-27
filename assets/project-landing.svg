@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Landing page mock-up">
+  <rect width="600" height="360" fill="#eef1fb"/>
+  <rect x="0" y="0" width="600" height="48" fill="#4f46e5"/>
+  <circle cx="28" cy="24" r="7" fill="#fff" opacity="0.9"/>
+  <rect x="430" y="18" width="50" height="12" rx="6" fill="#fff" opacity="0.7"/>
+  <rect x="490" y="18" width="50" height="12" rx="6" fill="#fff" opacity="0.7"/>
+  <rect x="60" y="110" width="280" height="26" rx="6" fill="#1c2333"/>
+  <rect x="60" y="150" width="220" height="16" rx="6" fill="#5a6478"/>
+  <rect x="60" y="176" width="180" height="16" rx="6" fill="#5a6478"/>
+  <rect x="60" y="214" width="130" height="40" rx="20" fill="#4f46e5"/>
+  <rect x="380" y="100" width="160" height="170" rx="14" fill="#c7d2fe"/>
+</svg>

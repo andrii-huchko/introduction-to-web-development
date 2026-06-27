@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Weather widget mock-up">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="#eef1fb"/>
+  <rect x="170" y="60" width="260" height="240" rx="20" fill="url(#sky)"/>
+  <circle cx="240" cy="140" r="34" fill="#fde68a"/>
+  <g stroke="#fde68a" stroke-width="6" stroke-linecap="round">
+    <line x1="240" y1="86" x2="240" y2="98"/>
+    <line x1="240" y1="182" x2="240" y2="194"/>
+    <line x1="186" y1="140" x2="198" y2="140"/>
+    <line x1="282" y1="140" x2="294" y2="140"/>
+  </g>
+  <path d="M300 150c0-22 36-22 36 0 14 0 14 22 0 22h-44c-14 0-14-22 8-22z" fill="#ffffff" opacity="0.95"/>
+  <text x="300" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" fill="#fff">21°</text>
+  <text x="300" y="272" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#e0e7ff">Kyiv, UA</text>
+</svg>
